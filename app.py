@@ -14,8 +14,8 @@ rf_model = load_model('random_forest_model.pkl')
 xgb_model = load_model('xgboost_model.pkl')
 
 # Streamlit app
-st.title("LDL Cholesterol Prediction")
-st.write("Enter Cholesterol (CHOL), Triglycerides (TG), and HDL values to predict LDL.")
+st.title("LDL Cholesterol Prediction ( mmol/L")
+st.write("Enter Cholesterol (CHOL), Triglycerides (TG), and HDL values in mmol/L to predict LDL.")
 
 # Input fields
 chol = st.number_input("Cholesterol (CHOL)", min_value=0.0, step=0.01)
